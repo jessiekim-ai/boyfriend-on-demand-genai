@@ -39,7 +39,7 @@ I did not capture the exact startup time. It was between 4 and 14 minutes, so I 
 ## What I learned
 
 1. **The model does not remember a character.** When I left the man's description out of one prompt, he came back with different hair and a different shirt. The full description has to go into every prompt.
-2. **Idle time costs more than generation in a small run.** The final 10 images took 38 seconds, but the Endpoint was on for about 97 minutes while I set up, tested and rewrote prompts. All of that time is billed: about USD 1.31 before tax, or about USD 0.13 per image, compared with a projected USD 0.001 at 1,000 images.
+2. **Idle time costs more than generation in a small run.** The final 10 images took 38 seconds, but the Endpoint was billed for about 94 minutes while I set up, tested and rewrote prompts. The actual bill was USD 1.25, or about USD 0.13 for each of the 10 final images, compared with a projected USD 0.001 at 1,000 images.
 3. **The price per image depends on how busy the GPU is.** For a fixed batch, a Job that stops by itself may be a better fit than an Endpoint that keeps running.
 
 ## Files
