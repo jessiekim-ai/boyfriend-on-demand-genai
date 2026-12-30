@@ -56,4 +56,4 @@ The notebook uses helper files from the [course repository](https://github.com/D
 
 This project is my homework for Module 1 of [Production AI Agents for Generative Media](https://datatalks.club/courses/production-ai-agents-generative-media) by DataTalksClub and Nebius. The base notebook and helper code come from the course (MIT License).
 
-The story and creative choices are mine, and the measurements are from my own run. I refined the prompts over several drafts and prepared this write-up with help from an AI assistant.
+The story, creative choices and measurements are mine.
